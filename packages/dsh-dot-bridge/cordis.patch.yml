@@ -1,0 +1,9 @@
+- insert:
+    - id: dsh-dot-bridge
+      name: dsh-dot-bridge
+    - id: tool-subagent-dot
+      name: '@deepseek-ai/dsh-tool-subagent'
+      config:
+        provider: dot
+        toolName: subagent_dot
+        maxDepth: provider-managed

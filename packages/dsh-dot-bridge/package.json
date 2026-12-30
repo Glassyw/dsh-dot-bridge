@@ -1,0 +1,70 @@
+{
+  "name": "dsh-dot-bridge",
+  "version": "0.13.1",
+  "private": true,
+  "type": "module",
+  "main": "index.mjs",
+  "files": [
+    "index.mjs",
+    "adapter.mjs",
+    "completion.mjs",
+    "queue.mjs",
+    "project-queue.mjs",
+    "rpc.mjs",
+    "service.mjs",
+    "egress.mjs",
+    "subscription-store.mjs",
+    "cordis.patch.yml",
+    "README.zh.md",
+    "client.js",
+    "settings-host.mjs",
+    "lifecycle.mjs",
+    "lifecycle-dpapi.ps1",
+    "provider.mjs",
+    "delegation.mjs",
+    "locale/*.json",
+    "context.mjs",
+    "progress-host.mjs",
+    "turn-driver.mjs",
+    "turn-mailbox.mjs",
+    "direct-chat.mjs",
+    "direct-host.mjs",
+    "binding-duration.mjs",
+    "model-protocol.mjs",
+    "model-settings.mjs",
+    "handoff-policy.mjs",
+    "history-snapshot.mjs",
+    "local-history-window.mjs"
+  ],
+  "engines": {
+    "dsh": ">=0.4.0-rc.1"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "0.4.0-rc.1",
+    "@deepseek-ai/schemastery": "*",
+    "@deepseek-ai/dsh-llm": "0.4.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-session-panel",
+        "@deepseek-ai/dsh-client-ui-workspace",
+        "@deepseek-ai/dsh-client-ui-primitives"
+      ],
+      "platform": "web"
+    }
+  },
+  "exports": {
+    ".": "./index.mjs",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "description": "Dot Chat & Subagents — native Dot Chat, configurable Dot subagents and connection manager"
+}

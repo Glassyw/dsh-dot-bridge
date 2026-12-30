@@ -1,0 +1,10 @@
+{
+  "name": "DSH-Dot-Events",
+  "description": "Authenticated local DSH Dot bridge: owner-bound direct chat and scoped task delegation.",
+  "transport": "MCP over a configured tunnel",
+  "tunnel_id": "<create-your-own-tunnel-id>",
+  "runtime_api_key": "<enter-in-DSH-settings-not-in-git>",
+  "server_url": "<your-own-configured-tunnel-endpoint>/mcp",
+  "queue_id": "dsh",
+  "note": "Illustrative setup values; not an importable ChatGPT connector definition. Keep credentials out of source control."
+}
